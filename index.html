@@ -462,7 +462,7 @@
     <div class="field-grid single">
       <div class="field">
         <label>월</label>
-        <input type="text" id="month" value="6월" placeholder="예: 7월">
+        <input type="text" id="month" value="7월" placeholder="예: 7월">
       </div>
     </div>
     <div class="field-grid single" style="margin-top:10px;">
@@ -608,9 +608,9 @@ function render() {
 
   document.getElementById('announcement').innerHTML = `
     <div class="ann-tag">서울 금강경 학교 일정</div>
-    <div class="ann-title">서울 금강경 학교 원만구족 스터디 ${month} 일정 안내</div>
+    <div class="ann-title">${month} 서울 금강경 학교 원만구족 스터디 일정 안내</div>
     <div class="ann-desc">
-      서울 금강경 학교 원만구족 스터디 ${month} 일정 알려드립니다.<br>
+      ${month} 서울 금강경 학교 원만구족 스터디 일정 알려드립니다.<br>
       ${description}
     </div>
     <div class="ann-section">타임 스케줄</div>
@@ -647,7 +647,7 @@ function buildPostData() {
   const tdLabel = tdStyle + ' background:#f5f5f5; white-space:nowrap; color:#666;';
   const tableStyle = 'border-collapse:collapse; width:100%; margin-bottom:16px;';
 
-  const html = `<p>서울 금강경 학교 원만구족 스터디 ${month} 일정 알려드립니다.<br>${description}</p>
+  const html = `<p>${month} 서울 금강경 학교 원만구족 스터디 일정 알려드립니다.<br>${description}</p>
 <p><strong>타임 스케줄</strong></p>
 <table style="${tableStyle}"><tbody>${sched.map(([a,b]) => `<tr><td style="${tdLabel}">${a}</td><td style="${tdStyle}">${b}</td></tr>`).join('')}</tbody></table>
 <p><strong>공부 내용</strong></p>
@@ -655,7 +655,7 @@ function buildPostData() {
 <p>공부하며 정진하는 원만구족 스터디는 모든 법우님들께 열려 있습니다.<br><strong>장소:</strong> ${location}<br><strong>문의:</strong> ${contact}</p>`;
 
   return {
-    title: `서울 금강경 학교 원만구족 스터디 ${month} 일정 안내`,
+    title: `${month} 서울 금강경 학교 원만구족 스터디 일정 안내`,
     html
   };
 }
